@@ -2,6 +2,10 @@
 """Write a dog's one-line Yelp review to <MAKEFUN_OUTPUT_DIR>/entry.txt.
 
 Stdlib only. Writes exactly one file and nothing else into the output dir.
+
+Dog logic: the vacuum is not docked stars for being loud — loud is
+honest work. It loses them for taking every crumb on the floor and
+giving nothing back: no belly rub, no snack, no tip for the house dog.
 """
 
 import os
